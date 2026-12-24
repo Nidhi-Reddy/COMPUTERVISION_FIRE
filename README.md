@@ -1,4 +1,5 @@
 **🔥 FireVision – Forest Fire and Smoke Detection System**
+
 FireVision is a computer vision and wildfire-response project designed to detect forest fires and smoke from images and videos, monitor active fire hotspots using satellite data, and support fire-spread forecasting and response planning.
 
 The project combines deep learning, computer vision, satellite observations, weather information, terrain data, and fire-spread simulation in an interactive command-centre application.
