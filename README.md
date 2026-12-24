@@ -238,9 +238,3 @@ python -m pytest -q tests
 - Integrate additional satellite data sources.
 - Improve fire-spread forecasting.
 - Expand deployment to edge devices.
-
-## 📄 License
-
-Add the appropriate licence for your project code.
-
-Third-party datasets and pretrained models remain subject to their respective licences. Refer to `DATASETS.md` for details.
