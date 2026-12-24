@@ -1,0 +1,196 @@
++ export HF_HUB_DISABLE_XET=1
++ HF_HUB_DISABLE_XET=1
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ sleep 10
++ pgrep -f 02_extract_features
++ python3 scripts/04_compare_backbones.py
+++ python3 -c 'import pandas as pd;print('\'' '\''.join(pd.read_csv('\''results/backbone_comparison.csv'\'').model[:2]))'
++ TOP2='convnext_tiny dinov2_vits14'
++ python3 scripts/07_video_temporal.py --root /home/user/data/videos/pyronear2025/data --backbones convnext_tiny dinov2_vits14 --max_frames 40
++ python3 scripts/06_weather_robustness.py --backbones convnext_tiny dinov2_vits14
++ python3 scripts/09_train_yolo.py --model weights/yolo11n.pt --imgsz 416 --epochs 6 --batch 16
++ echo CHAIN_DONE

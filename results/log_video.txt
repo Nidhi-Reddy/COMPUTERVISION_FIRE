@@ -1,0 +1,120 @@
+105 videos 3699 frames
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+40/3699 frames 2.71 fr/s
+80/3699 frames 2.75 fr/s
+120/3699 frames 2.80 fr/s
+160/3699 frames 2.81 fr/s
+200/3699 frames 2.80 fr/s
+240/3699 frames 2.81 fr/s
+280/3699 frames 2.81 fr/s
+320/3699 frames 2.81 fr/s
+360/3699 frames 2.82 fr/s
+400/3699 frames 2.81 fr/s
+440/3699 frames 2.83 fr/s
+480/3699 frames 2.83 fr/s
+520/3699 frames 2.83 fr/s
+560/3699 frames 2.83 fr/s
+600/3699 frames 2.83 fr/s
+640/3699 frames 2.83 fr/s
+680/3699 frames 2.83 fr/s
+720/3699 frames 2.83 fr/s
+760/3699 frames 2.83 fr/s
+800/3699 frames 2.83 fr/s
+840/3699 frames 2.83 fr/s
+880/3699 frames 2.83 fr/s
+920/3699 frames 2.82 fr/s
+960/3699 frames 2.80 fr/s
+1000/3699 frames 2.80 fr/s
+1040/3699 frames 2.80 fr/s
+1080/3699 frames 2.80 fr/s
+1120/3699 frames 2.80 fr/s
+1160/3699 frames 2.80 fr/s
+1200/3699 frames 2.79 fr/s
+1240/3699 frames 2.79 fr/s
+1248/3699 frames 2.79 fr/s
+1252/3699 frames 2.79 fr/s
+1269/3699 frames 2.80 fr/s
+1276/3699 frames 2.80 fr/s
+1316/3699 frames 2.80 fr/s
+1356/3699 frames 2.80 fr/s
+1396/3699 frames 2.81 fr/s
+1436/3699 frames 2.81 fr/s
+1476/3699 frames 2.81 fr/s
+1516/3699 frames 2.82 fr/s
+1556/3699 frames 2.82 fr/s
+1574/3699 frames 2.82 fr/s
+1591/3699 frames 2.82 fr/s
+1618/3699 frames 2.83 fr/s
+1658/3699 frames 2.83 fr/s
+1698/3699 frames 2.83 fr/s
+1711/3699 frames 2.84 fr/s
+1751/3699 frames 2.84 fr/s
+1791/3699 frames 2.84 fr/s
+1831/3699 frames 2.84 fr/s
+1871/3699 frames 2.85 fr/s
+1911/3699 frames 2.85 fr/s
+1951/3699 frames 2.85 fr/s
+1991/3699 frames 2.86 fr/s
+2031/3699 frames 2.87 fr/s
+2071/3699 frames 2.87 fr/s
+2111/3699 frames 2.87 fr/s
+2151/3699 frames 2.88 fr/s
+2191/3699 frames 2.88 fr/s
+2231/3699 frames 2.88 fr/s
+2271/3699 frames 2.88 fr/s
+2311/3699 frames 2.88 fr/s
+2351/3699 frames 2.88 fr/s
+2391/3699 frames 2.88 fr/s
+2431/3699 frames 2.88 fr/s
+2471/3699 frames 2.88 fr/s
+2511/3699 frames 2.88 fr/s
+2551/3699 frames 2.88 fr/s
+2591/3699 frames 2.88 fr/s
+2631/3699 frames 2.88 fr/s
+2671/3699 frames 2.88 fr/s
+2711/3699 frames 2.88 fr/s
+2751/3699 frames 2.88 fr/s
+2791/3699 frames 2.88 fr/s
+2831/3699 frames 2.88 fr/s
+2871/3699 frames 2.88 fr/s
+2911/3699 frames 2.88 fr/s
+2951/3699 frames 2.88 fr/s
+2955/3699 frames 2.88 fr/s
+2959/3699 frames 2.88 fr/s
+2964/3699 frames 2.88 fr/s
+2969/3699 frames 2.88 fr/s
+2988/3699 frames 2.88 fr/s
+2996/3699 frames 2.88 fr/s
+3036/3699 frames 2.88 fr/s
+3057/3699 frames 2.88 fr/s
+3096/3699 frames 2.88 fr/s
+3111/3699 frames 2.88 fr/s
+3151/3699 frames 2.88 fr/s
+3173/3699 frames 2.88 fr/s
+3213/3699 frames 2.87 fr/s
+3253/3699 frames 2.87 fr/s
+3277/3699 frames 2.87 fr/s
+3317/3699 frames 2.87 fr/s
+3357/3699 frames 2.87 fr/s
+3397/3699 frames 2.87 fr/s
+3437/3699 frames 2.87 fr/s
+3477/3699 frames 2.87 fr/s
+3517/3699 frames 2.87 fr/s
+3557/3699 frames 2.87 fr/s
+3590/3699 frames 2.87 fr/s
+3630/3699 frames 2.87 fr/s
+3659/3699 frames 2.87 fr/s
+3699/3699 frames 2.86 fr/s
+                         method  threshold  frame_AP  frame_F1  frame_precision  frame_recall videos_detected  video_detection_rate  median_delay_frames  pre_smoke_false_alarm_rate
+ single-frame (full frame only)      0.125    0.7647    0.7178           0.5975        0.8986           51/52                0.9808                  0.0                      0.9095
+single-frame (full + 2x2 tiles)      0.150    0.8167    0.7436           0.5918        1.0000           52/52                1.0000                  0.0                      1.0000
+      EMA smoothing (alpha=0.5)      0.200    0.8167    0.7438           0.5921        1.0000           52/52                1.0000                  0.0                      0.9957
+             2-of-3 persistence      0.200    0.8167    0.7498           0.6041        0.9882           52/52                1.0000                  0.0                      0.9282
+             3-of-5 persistence      0.100    0.8167    0.7503           0.6106        0.9730           52/52                1.0000                  0.0                      0.8793
+             GRU temporal model      0.375    0.8474    0.7772           0.8511        0.7151           50/52                0.9615                  1.0                      0.0661
+  source  videos  frames  smoke_frames
+     adf       1      40            40
+     awf      16     398           374
+   force       4     160           105
+  hpwren      31    1213           567
+pyronear       6     190            97

@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+efficientnet_b0 train (6000, 1280) 45.2 img/s
+efficientnet_b0 val (1706, 1280) 45.1 img/s
+efficientnet_b0 test (4306, 1280) 46.5 img/s
+convnext_tiny train (6000, 768) 23.8 img/s
+convnext_tiny val (1706, 768) 27.8 img/s
+convnext_tiny test (4306, 768) 25.1 img/s
+dinov2_vits14 train (6000, 384) 27.0 img/s
+dinov2_vits14 val (1706, 384) 27.4 img/s
+dinov2_vits14 test (4306, 384) 27.7 img/s
+resnet50 train (6000, 2048) 21.8 img/s
+resnet50 val (1706, 2048) 22.1 img/s
+resnet50 test (4306, 2048) 21.9 img/s

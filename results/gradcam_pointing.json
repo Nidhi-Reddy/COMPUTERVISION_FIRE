@@ -1,0 +1,14 @@
+{
+  "fire": {
+    "n": 300,
+    "pointing_acc": 0.6233333333333333,
+    "centre_baseline": 0.31333333333333335,
+    "mean_box_area_fraction": 0.05586809291600788
+  },
+  "smoke": {
+    "n": 300,
+    "pointing_acc": 0.6666666666666666,
+    "centre_baseline": 0.5866666666666667,
+    "mean_box_area_fraction": 0.2759593105290179
+  }
+}

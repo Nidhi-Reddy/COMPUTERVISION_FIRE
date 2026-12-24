@@ -1,0 +1,37 @@
+{
+  "n_val_videos": 47,
+  "n_test_videos": 58,
+  "n_test_frames": 2001,
+  "by_source": [
+    {
+      "source": "adf",
+      "videos": 1,
+      "frames": 40,
+      "smoke_frames": 40
+    },
+    {
+      "source": "awf",
+      "videos": 16,
+      "frames": 398,
+      "smoke_frames": 374
+    },
+    {
+      "source": "force",
+      "videos": 4,
+      "frames": 160,
+      "smoke_frames": 105
+    },
+    {
+      "source": "hpwren",
+      "videos": 31,
+      "frames": 1213,
+      "smoke_frames": 567
+    },
+    {
+      "source": "pyronear",
+      "videos": 6,
+      "frames": 190,
+      "smoke_frames": 97
+    }
+  ]
+}

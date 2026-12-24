@@ -1,0 +1,19 @@
+efficientnet_b0 val mAP 0.9503 test mAP 0.9516
+convnext_tiny val mAP 0.9613 test mAP 0.9612
+dinov2_vits14 val mAP 0.9570 test mAP 0.9598
+resnet50 val mAP 0.9406 test mAP 0.9449
+          model  val_mAP    mAP  fire_AP  smoke_AP  macro_F1  exact_match_acc  event_acc  false_alarm_rate  miss_rate
+  convnext_tiny   0.9613 0.9612   0.9728    0.9496    0.9026           0.8558     0.9155            0.0758     0.0921
+  dinov2_vits14   0.9570 0.9598   0.9637    0.9560    0.8989           0.8532     0.9157            0.0958     0.0743
+efficientnet_b0   0.9503 0.9516   0.9594    0.9439    0.8907           0.8446     0.9076            0.1042     0.0821
+       resnet50   0.9406 0.9449   0.9523    0.9375    0.8799           0.8344     0.9057            0.0823     0.1047
+                                                    model  val_mAP    mAP  fire_AP  smoke_AP  macro_F1  exact_match_acc  event_acc  false_alarm_rate
+                      concat(convnext_tiny+dinov2_vits14)   0.9754 0.9730   0.9767    0.9693    0.9226           0.8904     0.9410            0.0594
+avg(efficientnet_b0+convnext_tiny+dinov2_vits14+resnet50)   0.9750 0.9740   0.9789    0.9691    0.9298           0.8974     0.9452            0.0409
+                         avg(convnext_tiny+dinov2_vits14)   0.9719 0.9708   0.9764    0.9652    0.9182           0.8804     0.9331            0.0474
+                              avg(dinov2_vits14+resnet50)   0.9697 0.9691   0.9733    0.9649    0.9163           0.8809     0.9368            0.0638
+                       avg(efficientnet_b0+dinov2_vits14)   0.9693 0.9692   0.9720    0.9664    0.9208           0.8837     0.9359            0.0768
+                              avg(convnext_tiny+resnet50)   0.9685 0.9667   0.9752    0.9583    0.9119           0.8732     0.9324            0.0569
+                       avg(efficientnet_b0+convnext_tiny)   0.9661 0.9683   0.9760    0.9605    0.9193           0.8788     0.9329            0.0718
+                            avg(efficientnet_b0+resnet50)   0.9643 0.9644   0.9712    0.9577    0.9051           0.8686     0.9266            0.0554
+best ensemble vs best single (test mAP diff, 95% CI, p): (0.011739080929740898, 0.009436563147004348, 0.014356705317499326, 0.0)

@@ -1,0 +1,10 @@
+{
+  "best_single": "convnext_tiny",
+  "best_ensemble": "concat(convnext_tiny+dinov2_vits14)",
+  "test_mAP_diff": 0.011739080929740898,
+  "ci95": [
+    0.009436563147004348,
+    0.014356705317499326
+  ],
+  "p_value": 0.0
+}

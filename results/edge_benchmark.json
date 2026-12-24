@@ -1,0 +1,38 @@
+{
+  "n_test": 1000,
+  "seed": 11,
+  "threads": 4,
+  "cpu": "build machine CPU (4 cores)",
+  "rows": [
+    {
+      "runtime": "PyTorch FP32",
+      "model_MB": null,
+      "ms_per_image": 99.38115749991994,
+      "ms_per_tiled_frame": 326.59284550004486,
+      "mAP": 0.9738222781894592,
+      "false_alarm_rate": 0.0593607305936073,
+      "miss_rate": 0.06049822064056942,
+      "max_abs_prob_diff_vs_torch": 0.0
+    },
+    {
+      "runtime": "ONNX Runtime FP32",
+      "model_MB": 198.006415,
+      "ms_per_image": 164.29765649991168,
+      "ms_per_tiled_frame": 470.94341399997575,
+      "mAP": 0.9738222781894592,
+      "false_alarm_rate": 0.0593607305936073,
+      "miss_rate": 0.06049822064056942,
+      "max_abs_prob_diff_vs_torch": 5.245208740234375e-06
+    },
+    {
+      "runtime": "ONNX Runtime INT8 (dynamic)",
+      "model_MB": 50.597846,
+      "ms_per_image": 250.8840229999123,
+      "ms_per_tiled_frame": 904.3451935000348,
+      "mAP": 0.9617467088872921,
+      "false_alarm_rate": 0.07990867579908675,
+      "miss_rate": 0.06939501779359436,
+      "max_abs_prob_diff_vs_torch": 0.6506038308143616
+    }
+  ]
+}

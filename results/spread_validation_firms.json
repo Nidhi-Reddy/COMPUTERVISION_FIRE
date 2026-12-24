@@ -1,0 +1,28 @@
+{
+  "events": 51,
+  "new_hotspots": 287,
+  "directional_skill": {
+    "sim": 0.5277277022339018,
+    "sim_wind_reversed": 0.47180114071213647,
+    "no_skill": 0.5
+  },
+  "skill_sim_minus_half": [
+    0.027727702233901766,
+    -0.025508168665698223,
+    0.08395154757269085
+  ],
+  "skill_sim_minus_reversed": [
+    0.055926561521765276,
+    -0.01901977659534849,
+    0.13521342064282277
+  ],
+  "median_direction_error_deg": {
+    "sim": 68.76345010888132,
+    "sim_wind_reversed": 94.77406390328451,
+    "random_expectation": 90.0
+  },
+  "share_of_events_with_whole_grid_burnt": 0.0,
+  "median_sim_area_ha": 459.0,
+  "weather": "ERA5 hourly via Open-Meteo archive API",
+  "suppression": "none simulated (unknown)"
+}

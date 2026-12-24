@@ -1,0 +1,46 @@
+{
+  "calibration_events": 88,
+  "test_events": 77,
+  "chosen": {
+    "r0_mult": 0.5,
+    "wind_mult": 1.0
+  },
+  "test_default": {
+    "n": 77,
+    "timing_err": 0.7714489148227953,
+    "timing_err_median": 0.6931471805599453,
+    "reached": 0.4628689492325856,
+    "skill": 0.5223855869959765,
+    "median_area_t1_ha": 473.0
+  },
+  "test_calibrated": {
+    "n": 77,
+    "timing_err": 0.6487205184434317,
+    "timing_err_median": 0.6931471805599453,
+    "reached": 0.3133580705009276,
+    "skill": 0.5067682197552327,
+    "median_area_t1_ha": 232.0
+  },
+  "test_calibrated_wind_reversed": {
+    "n": 77,
+    "timing_err": 0.6573741889369724,
+    "timing_err_median": 0.6931471805599453,
+    "reached": 0.20151046644553136,
+    "skill": 0.5008990047951087,
+    "median_area_t1_ha": 275.0
+  },
+  "timing_err_change_mean": -0.12272839637936371,
+  "timing_err_change_ci95": [
+    -0.19739859325166306,
+    -0.04793522954199287
+  ],
+  "skill_minus_half_ci95": [
+    -0.036169822241250815,
+    0.05178501933372063
+  ],
+  "note": "split by time; parameters chosen on 2013-2020 only; weather ERA5 (Open-Meteo archive), NASA POWER where the archive failed; no suppression simulated",
+  "weather_sources": {
+    "era5": 179,
+    "nasa_power": 8
+  }
+}

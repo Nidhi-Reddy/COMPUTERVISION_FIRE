@@ -1,0 +1,9 @@
+data/
+runs/
+__pycache__/
+*.pyc
+.env
+*.db
+data/alert_frames/
+data/hard_negatives/
+models/edge/

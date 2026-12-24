@@ -1,0 +1,7 @@
+{
+  "r0_mult": 0.5,
+  "wind_mult": 1.0,
+  "source": "scripts/30_calibrate_spread.py",
+  "test_timing_err_default": 0.7714489148227953,
+  "test_timing_err_calibrated": 0.6487205184434317
+}

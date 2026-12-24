@@ -1,0 +1,27 @@
+{
+  "images": 600,
+  "fire": {
+    "pixel_precision": 0.6500847936687394,
+    "box_recall": 0.48826291079812206,
+    "image_acc": 0.895,
+    "area_spearman": 0.7484719791451986
+  },
+  "fire_hsv_baseline": {
+    "pixel_precision": 0.1820285908781484,
+    "box_recall": 0.5,
+    "image_acc": 0.6266666666666667,
+    "area_spearman": 0.5817562880226262
+  },
+  "smoke": {
+    "pixel_precision": 0.8473657289002557,
+    "box_recall": 0.6483180428134556,
+    "image_acc": 0.8483333333333334,
+    "area_spearman": 0.8007346332085864
+  },
+  "thresholds": {
+    "fire": 0.9,
+    "smoke": 0.9
+  },
+  "train_images": 2500,
+  "supervision": "D-Fire boxes (+ flame colour for fire); no pixel labels"
+}

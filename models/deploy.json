@@ -1,0 +1,116 @@
+{
+  "members": [
+    {
+      "name": "convnext_tiny+dinov2_vits14",
+      "type": "concat",
+      "backbones": [
+        "convnext_tiny",
+        "dinov2_vits14"
+      ],
+      "probe": "models/probe_concat.pkl"
+    }
+  ],
+  "thresholds": [
+    0.5499999999999999,
+    0.43999999999999995
+  ],
+  "ensemble": "concat(convnext_tiny+dinov2_vits14)",
+  "detector": "models/yolo_fire_smoke.pt",
+  "detector_imgsz": 416,
+  "fusion_w_det": 0.30000000000000004,
+  "fusion_thresholds": [
+    0.38999999999999996,
+    0.3999999999999999
+  ],
+  "video_results": [
+    {
+      "method": "single-frame (full frame only)",
+      "threshold": 0.68,
+      "frame_AP": 0.7646840267889394,
+      "frame_F1": 0.4759586122945831,
+      "frame_precision": 0.85,
+      "frame_recall": 0.3305156382079459,
+      "videos_detected": "27/52",
+      "video_detection_rate": 0.5192307692307693,
+      "median_delay_frames": 2.0,
+      "pre_smoke_false_alarm_rate": 0.0675287356321839
+    },
+    {
+      "method": "single-frame (full + 2x2 tiles)",
+      "threshold": 0.88,
+      "frame_AP": 0.8167040589868573,
+      "frame_F1": 0.519277108433735,
+      "frame_precision": 0.9035639412997905,
+      "frame_recall": 0.3643279797125951,
+      "videos_detected": "35/52",
+      "video_detection_rate": 0.6730769230769231,
+      "median_delay_frames": 3.0,
+      "pre_smoke_false_alarm_rate": 0.050287356321839
+    },
+    {
+      "method": "EMA smoothing (alpha=0.5)",
+      "threshold": 0.88,
+      "frame_AP": 0.8167040589868573,
+      "frame_F1": 0.4897706137631742,
+      "frame_precision": 0.9186046511627908,
+      "frame_recall": 0.3338968723584108,
+      "videos_detected": "30/52",
+      "video_detection_rate": 0.5769230769230769,
+      "median_delay_frames": 4.0,
+      "pre_smoke_false_alarm_rate": 0.0416666666666666
+    },
+    {
+      "method": "2-of-3 persistence",
+      "threshold": 0.88,
+      "frame_AP": 0.8167040589868573,
+      "frame_F1": 0.5024570024570024,
+      "frame_precision": 0.9191011235955056,
+      "frame_recall": 0.345731191885038,
+      "videos_detected": "32/52",
+      "video_detection_rate": 0.6153846153846154,
+      "median_delay_frames": 3.5,
+      "pre_smoke_false_alarm_rate": 0.0416666666666666
+    },
+    {
+      "method": "3-of-5 persistence",
+      "threshold": 0.87,
+      "frame_AP": 0.8167040589868573,
+      "frame_F1": 0.5115995115995116,
+      "frame_precision": 0.9208791208791208,
+      "frame_recall": 0.3541842772612003,
+      "videos_detected": "30/52",
+      "video_detection_rate": 0.5769230769230769,
+      "median_delay_frames": 4.0,
+      "pre_smoke_false_alarm_rate": 0.0416666666666666
+    },
+    {
+      "method": "GRU temporal model",
+      "threshold": 0.77,
+      "frame_AP": 0.8473946861246315,
+      "frame_F1": 0.7054108216432866,
+      "frame_precision": 0.8659286592865929,
+      "frame_recall": 0.5950972104818258,
+      "videos_detected": "46/52",
+      "video_detection_rate": 0.8846153846153846,
+      "median_delay_frames": 3.0,
+      "pre_smoke_false_alarm_rate": 0.0244252873563218
+    }
+  ],
+  "temporal": {
+    "k": 2,
+    "n": 3
+  },
+  "video": {
+    "backbones": [
+      "convnext_tiny",
+      "dinov2_vits14"
+    ],
+    "probes": [
+      "models/probe_convnext_tiny.pkl",
+      "models/probe_dinov2_vits14.pkl"
+    ],
+    "gru": "models/temporal_gru.pt",
+    "gru_threshold": 0.77,
+    "note": "threshold tuned on VAL videos for <=10% pre-smoke false alarms"
+  }
+}
